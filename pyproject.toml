@@ -1,0 +1,27 @@
+[project]
+name = "memory-companion"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Mohammad Taradeh (PDF)",email = "mohammad.taradeh@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi (>=0.118.0,<0.119.0)",
+    "uvicorn (>=0.37.0,<0.38.0)",
+    "streamlit (>=1.50.0,<2.0.0)",
+    "openai (>=2.1.0,<3.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "pydantic (>=2.11.10,<3.0.0)",
+    "sqlite-utils (>=3.38,<4.0)",
+    "streamlit-mic-recorder (>=0.0.8,<0.0.9)",
+    # "pydub (>=0.25.1,<0.26.0)"  # Removed pydub dependency as ffmpeg is not wanted
+]
+
+[tool.poetry]
+packages = [{include = "memory_companion", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
